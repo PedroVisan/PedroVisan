@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou Pedro Viana Santos
+# Olá, eu sou Pedro Viana Santos
 
 💻 **Desenvolvedor Backend em Formação** | 🎓 **Técnico em Informática para Internet** 🚀 Futuro Tecnólogo em Sistemas para Internet (**Senac SP**)  
 Apaixonado por lógica, arquitetura de sistemas e pela resolução de desafios complexos.
